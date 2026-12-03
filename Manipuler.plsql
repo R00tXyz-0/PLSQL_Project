@@ -1,11 +1,4 @@
 
---1--
-
---Ecrire une fonction Recette_annuelle_Par_Client qui prend comme paramètre le numéro 
---d’un client et une année et retourne la recette annuelle réalisée par rapport 
---à ce client (somme des montants de toutes les factures du client en cette année). 
---La fonction doit gérer l’erreur (exception interne) : Client inconnu. 
-
 CREATE OR REPLACE FUNCTION Recette_annuel_Par_Client(
     PNumClient Number,
     PYear NUMBER
@@ -23,14 +16,6 @@ END;
 -- set serveroutput On;
 -- SELECT Recette_annuel_Par_Client(1, 2021) FROM DUAL;
 
-
---Ecrire une procédure Relevé_Abonnement_Par_Periode qui prend trois paramètres : le 
---numéro d’un abonnement, la date de début d’une période et la date de fin d’une période. Cette 
---procédure affiche toutes les informations concernant les factures de cet abonnement pendant la 
---période entre date de début et date de fin. La procédure doit aussi afficher le nombre de factures 
---payées et le nombre de factures non payées. Elle doit également gérer deux erreurs (une exception 
---externe et une exception interne) : date de début supérieur strictement à date de fin et numéro 
---d’abonnement inconnu.
 CREATE OR REPLACE PROCEDURE Releve_Abonnement_Par_Periode (
     PNumAbonnnemet Number,
     P_DebutPeriode Date,
